@@ -56,8 +56,7 @@ class Temperature:
             return self._value
         if self._unit == "C":
             return self._value * 9.0 / 5.0 + 32.0
-        return (self._value - 273.15) * 9 / 5 + 32.0
-        # return (self._value - 273.15) * 9.0 / 5.0 + 32.0
+        return (self._value - 273.15) * 9.0 / 5.0 + 32.0
 
     def convert_to(self, target_unit: str) -> Temperature:
         """Convert temperature to target unit"""

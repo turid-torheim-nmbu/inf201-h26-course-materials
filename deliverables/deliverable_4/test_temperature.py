@@ -60,7 +60,7 @@ def test_unit_conversions(
     t_k = Temperature(kelvin, "K")
     assert t_k.to_celsius() == pytest.approx(celsius)
     assert t_k.to_fahrenheit() == pytest.approx(fahrenheit)
-    assert t_k.to_kelvin() == pytest.approx(fahrenheit)
+    assert t_k.to_kelvin() == pytest.approx(kelvin)
 
 
 def test_convert_to_bad_units() -> None:
