@@ -1,0 +1,8 @@
+Suggested prompts for the repositories demoed in class:
+
+For example in gradebook_demo:
+- Short version: Clean up gradebook.py and handle messy inputs.
+- More complete version: Read README.md and AGENTS.md. Run pytest, inspect the failures, and update gradebook.py until all tests pass.
+
+For example in agentic_coding_toolbox:
+- Refactor sensor_analysis.py so that all tests in test_sensor_analysis.py pass, following the rules in .github/copilot-instructions.md. Do not modify test_sensor_analysis.py.
